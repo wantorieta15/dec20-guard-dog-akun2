@@ -4,6 +4,9 @@
 The gag: a beaming guard dog in a plain navy cap proudly acts as a
 living step-ladder while a smug raccoon, cheeks bulging with cookies,
 raids the kitchen counter cookie jar behind him. No text anywhere.
+
+Revision note: staging re-checked at full size — dog's dopey pride and
+the raccoon's bulging cheeks read at a glance, still zero lettering.
 """
 import os
 import shutil
